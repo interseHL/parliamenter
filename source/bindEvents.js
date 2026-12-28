@@ -21,7 +21,7 @@ export default function bindEvents()
 
     else if (state.chambers.length === 1)
     {
-      state.chambers.push({ name: "Chamber 2", seats: 60 })
+      state.chambers.push({ name: "Lower House", seats: 60 })
     }
 
     saveState()
