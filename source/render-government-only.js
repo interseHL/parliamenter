@@ -1,7 +1,7 @@
 import { state } from './consts.js'
-import escapeHTML from './escapeHTML.js'
+import escapeHTML from './escape-html.js'
 import render from './render.js'
-import saveState from './saveState.js'
+import saveState from './save-state.js'
 
 export default function renderGovernmentOnly()
 {

@@ -1,8 +1,8 @@
-import bindEvents from './bindEvents.js'
-import chamberTotal from './chamberTotal.js'
+import bindEvents from './bind-events.js'
+import chamberTotal from './chamber-total.js'
 import { state, activeChamber } from './consts.js'
-import escapeHTML from './escapeHTML.js'
-import governmentSeats from './governmentSeat.js'
+import escapeHTML from './escape-html.js'
+import governmentSeats from './government-seat.js'
 
 export default function render()
 {
