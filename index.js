@@ -1,3 +1,3 @@
 import render from './source/render.js'
 
-render()
+addEventListener('DOMContentLoaded', render)
