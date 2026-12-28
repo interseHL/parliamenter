@@ -1,3 +1,3 @@
-import render from './source/render'
+import render from './source/render.js'
 
 render()

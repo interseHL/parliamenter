@@ -1,4 +1,4 @@
-import loadState from './loadState'
+import loadState from './loadState.js'
 
 var STORAGE_KEY = "parliamenter-state"
 

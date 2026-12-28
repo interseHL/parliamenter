@@ -1,4 +1,4 @@
-import { STORAGE_KEY, defaults } from './consts'
+import { STORAGE_KEY, defaults } from './consts.js'
 
 export default function loadState()
 {

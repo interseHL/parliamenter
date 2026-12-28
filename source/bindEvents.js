@@ -1,8 +1,8 @@
-import chamberTotal from './chamberTotal'
-import { state, activeChamber } from './consts'
-import render from './render'
-import renderGovernmentOnly from './renderGovernmentOnly'
-import saveState from './saveState'
+import chamberTotal from './chamberTotal.js'
+import { state, activeChamber } from './consts.js'
+import render from './render.js'
+import renderGovernmentOnly from './renderGovernmentOnly.js'
+import saveState from './saveState.js'
 
 export default function bindEvents()
 {
